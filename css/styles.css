@@ -2340,9 +2340,6 @@ img, svg{ max-width:100%; }
   .search-inline{ width:100%; }
   .search-inline input{ width:100%; }
 
-  .filters{ padding:12px; gap:7px; }
-  .filter{ font-size:11px; padding:6px 12px; }
-
   .products-grid{ grid-template-columns:repeat(2,1fr); gap:12px; }
   .product-name{ font-size:14px; }
   .price{ font-size:18px; }
@@ -2377,14 +2374,28 @@ img, svg{ max-width:100%; }
 .btn-pdf:active{ transform:translate(2px,2px); box-shadow:1px 1px 0 var(--pink); }
 @media (max-width:760px){ .head-tools{ width:100%; } .btn-pdf{ width:100%; justify-content:center; } }
 
-/* ===== Filtros en móvil: fila horizontal deslizable (no lista larga) ===== */
+/* ===== Caja de filtros: categorías (arriba) + edades fijas (abajo) ===== */
+.filterbar{
+  background:var(--paper-2); border:2px solid var(--ink); border-radius:14px;
+  padding:14px; box-shadow:4px 4px 0 var(--ink); margin-bottom:22px;
+}
+.filters-cats{ display:flex; flex-wrap:wrap; gap:9px; }
+.filters-ages{
+  display:flex; flex-wrap:wrap; gap:9px;
+  margin-top:12px; padding-top:12px; border-top:2px dashed rgba(20,18,46,.22);
+}
+
 @media (max-width:760px){
-  .filters{
-    flex-wrap:nowrap; overflow-x:auto; overflow-y:hidden; justify-content:flex-start;
-    -webkit-overflow-scrolling:touch; scrollbar-width:none; padding:12px;
-    scroll-snap-type:x proximity;
+  .filterbar{ padding:12px; }
+  /* chips un poco más grandes en móvil */
+  .filter{ font-size:13px; padding:9px 15px; }
+  /* categorías en 2 filas; si hay más, scroll vertical corto (hasta ~3 filas) */
+  .filters-cats{
+    max-height:104px; overflow-y:auto; gap:8px;
+    -webkit-overflow-scrolling:touch; scrollbar-width:none;
+    align-content:flex-start;
   }
-  .filters::-webkit-scrollbar{ display:none; }
-  .filters .filter{ flex:0 0 auto; scroll-snap-align:start; }
-  .filters .filter-div{ flex:0 0 auto; height:24px; align-self:center; }
+  .filters-cats::-webkit-scrollbar{ display:none; }
+  /* las edades SIEMPRE visibles, no entran en el scroll */
+  .filters-ages{ margin-top:10px; padding-top:10px; }
 }

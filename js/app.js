@@ -22,20 +22,25 @@ function buildFilters(){
   const activos = (Store.data.productos||[]).filter(p=>p.activo!==false);
   const presentes = new Set(activos.map(p=>p.categoria));
   const cats = (Store.data.categorias || []).filter(c=>presentes.has(c));
+
   const c = $('#filters');
   c.innerHTML = '';
   c.appendChild(filter('Todo', 'cat', 'all', state.cat==='all'));
   cats.forEach(cat=> c.appendChild(filter(cat, 'cat', cat, state.cat===cat)));
-  const div = document.createElement('div'); div.className='filter-div'; c.appendChild(div);
-  c.appendChild(filter('Todas edades', 'age', '', state.age===null));
-  ['+12','+16','+18'].forEach(e=> c.appendChild(filter(e, 'age', e, state.age===e)));
 
-  c.onclick = ev=>{
+  const a = $('#age-filters');
+  a.innerHTML = '';
+  a.appendChild(filter('Todas edades', 'age', '', state.age===null));
+  ['+12','+16','+18'].forEach(e=> a.appendChild(filter(e, 'age', e, state.age===e)));
+
+  const onClick = ev=>{
     const b = ev.target.closest('.filter'); if(!b) return;
     if(b.dataset.kind==='cat'){ state.cat=b.dataset.v; }
     else { state.age = b.dataset.v || null; }
     buildFilters(); render();
   };
+  c.onclick = onClick;
+  a.onclick = onClick;
 }
 function filter(label, kind, v, active){
   const b=document.createElement('button');
