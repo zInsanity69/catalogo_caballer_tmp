@@ -1,0 +1,13 @@
+{
+  "Gusanitos 10u.": {"precio":2.00,"edad":"+12","desc":"Produce un efecto de rotación con estela plateada."},
+  "Abeja Borracha 3u.": {"precio":1.50,"edad":"+12","desc":"Gira en el suelo a gran velocidad con colores."},
+  "Payasitos 3u.": {"precio":1.50,"edad":"+12","desc":"Producto que rueda en el suelo con estela de colores."},
+  "Ciclope 2u.": {"precio":2.50,"edad":"+12","desc":"Gira en el suelo a gran velocidad con colores."},
+  "Ranas 4u.": {"precio":2.00,"edad":"+12","desc":"Divertido artificio que se desplaza dando saltos.","oferta":"3x5€","badge":"NUEVO"},
+  "Bomberitos 6u.": {"precio":3.00,"edad":"+12","desc":"Gira en el suelo a gran velocidad con colores.","oferta":"3x5€"},
+  "Turbo Spinner 4u.": {"precio":3.50,"edad":"+12","desc":"Gira con luz, tres cambios de color y efecto cracker."},
+  "Driblings 4u.": {"precio":4.49,"edad":"+16","desc":"Realiza un torbellino en el suelo con cambios de colores y final cracker.","badge":"NUEVO"},
+  "Ruletas 3u.": {"precio":3.00,"edad":"+12","desc":"Gira en el suelo con un efecto plateado.","oferta":"2x4,50€"},
+  "Fichas 4u.": {"precio":2.00,"edad":"+12","desc":"Al prender la mecha de inicio gira en el suelo con un efecto plateado.","oferta":"3x5€"},
+  "Camelia pequeña 12u.": {"precio":3.00,"edad":"+12","desc":"Realiza una rueda en el suelo con estela plateada.","badge":"NUEVO"}
+}

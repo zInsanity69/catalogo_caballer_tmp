@@ -1,0 +1,21 @@
+{
+  "Trueno Especial 8u.": {"precio":11.95,"edad":"+18","desc":"Realiza una detonación de fuerte intensidad."},
+  "Trueno Gigante 5u.": {"precio":14.95,"edad":"+18","desc":"Realiza una detonación de fuerte intensidad."},
+  "Trueno Che Q. Tro 5u.": {"precio":12.95,"edad":"+18","desc":"Realiza una detonación de fuerte intensidad."},
+  "Trueno Peñatro": {"precio":9.50,"edad":"+18","desc":"Trueno de mecha que produce una fuerte detonación."},
+  "Trueno FAM 0 10u.": {"precio":10.99,"edad":"+18","desc":"Realiza un estallido de fuerte intensidad.","badge":"NUEVO"},
+  "Trueno FAM 6 5u.": {"precio":12.00,"edad":"+18","desc":"Realiza una detonación de fuerte intensidad.","badge":"NUEVO"},
+  "Cheroki Nº3 5u.": {"precio":9.50,"edad":"+18","desc":"Realiza una detonación de fuerte intensidad."},
+  "Cheroki XXL 5u.": {"precio":12.95,"edad":"+18","desc":"Realiza una detonación de fuerte intensidad."},
+  "Cheroki Nº4 5u.": {"precio":10.95,"edad":"+18","desc":"Realiza una detonación de fuerte intensidad."},
+  "Cheroki Cadete": {"precio":7.95,"edad":"+18","desc":"Trueno de mecha de iniciación que produce una detonación fuerte."},
+  "Traca 20 Petardos": {"precio":1.00,"edad":"+16","desc":"Realiza una detonación de fuerte intensidad."},
+  "Trons Piro 3": {"precio":7.95,"edad":"+18","desc":"Tradicional trueno con doble mecha y fuerte detonación."},
+  "Traca 40 cobras": {"precio":1.50,"edad":"+18","desc":"Realiza una detonación de fuerte intensidad."},
+  "Traca 160 cobras": {"precio":6.00,"edad":"+18","desc":"Realiza una detonación de fuerte intensidad."},
+  "Traca 500 cobras": {"precio":15.00,"edad":"+18","desc":"Produce una traca de 500 detonaciones de mediana intensidad."},
+  "Traca Saltarines": {"precio":1.00,"edad":"+16","desc":"Realiza una detonación de fuerte intensidad.","oferta":"3x3€"},
+  "Traca Mandarín": {"precio":1.00,"edad":"+16","desc":"Realiza una detonación de fuerte intensidad.","oferta":"3x2€"},
+  "Traca 400 Ninjas": {"precio":10.99,"edad":"+18","desc":"Produce la detonación de 400 truenos de mediana intensidad.","badge":"NUEVO"},
+  "Oferta Cherokis 2026": {"precio":34.95,"precio_antes":41.35,"edad":"+18","desc":"Los 4 Cherokis juntos: Nº3, Nº4, XXL y Cadete.","badge":"OFERTA"}
+}

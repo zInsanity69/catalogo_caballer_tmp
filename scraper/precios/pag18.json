@@ -1,0 +1,10 @@
+{
+  "Bat. Efectos 16d. 25mm": {"precio":12.00,"precio_antes":24.95,"edad":"+18","desc":"Realiza efectos combinados de efectos y colores.","badge":"OFERTA","incierto":true},
+  "Systemblock 36d. 16mm": {"precio":20.00,"precio_antes":29.99,"edad":"+18","desc":"Batería que realiza un combinado de efectos y colores.","badge":"OFERTA","incierto":true},
+  "Casiopea 36d. 30mm": {"precio":60.00,"edad":"+16","desc":"Batería de 36 disparos, calibre 30mm y tiempo de duración de 30''-35''."},
+  "Orion 36d. 30mm": {"precio":60.00,"edad":"+16","desc":"Batería de 36 disparos, calibre 30mm y tiempo de duración de 30''-35''."},
+  "Cibeles 49d. 20mm": {"precio":28.00,"edad":"+16","desc":"Batería de 49 disparos, calibre 20mm y tiempo de duración de 40''-45''."},
+  "Trevi 49d. 20mm": {"precio":34.00,"edad":"+16","desc":"Batería de 49 disparos, calibre 20mm y tiempo de duración de 40''-45''."},
+  "Bestia de vulcano 100d. 20mm": {"precio":62.00,"edad":"+16","desc":"Batería de 100 disparos, calibre 20mm y tiempo de duración de 50''-55''."},
+  "Tifon 100d. 20mm": {"precio":62.00,"edad":"+16","desc":"Batería de 100 disparos, calibre 20mm y tiempo de duración de 50''-55''."}
+}

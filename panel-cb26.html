@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Gestión · Caballer</title>
+<link rel="icon" href="assets/icono.jpeg">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login-gate" id="login-gate">
+  <form class="login-card" id="login-form">
+    <h1>GESTIÓN<br><span>CABALLER</span></h1>
+    <p>Acceso restringido. Introduce la contraseña.</p>
+    <input type="password" id="login-pass" placeholder="Contraseña" autocomplete="current-password" autofocus>
+    <button class="abtn pink" type="submit" style="width:100%;justify-content:center;padding:13px">Entrar</button>
+    <div class="login-err" id="login-err"></div>
+  </form>
+</div>
+
+<!-- PANEL (oculto hasta login) -->
+<div id="admin-app" style="display:none">
+  <div class="admin-top">
+    <div class="brand"><span class="pink">CABALLER</span> · GESTIÓN</div>
+    <div class="spacer"></div>
+    <button class="abtn ghost" id="btn-config">⚙ Ajustes</button>
+    <button class="abtn ghost" id="btn-new">+ Nuevo producto</button>
+    <label class="abtn ghost" style="cursor:pointer">⭱ Importar JSON
+      <input type="file" id="import-file" accept="application/json" hidden>
+    </label>
+    <button class="abtn pink" id="btn-export">⭳ Exportar / Publicar</button>
+    <button class="abtn ghost" id="btn-logout">Salir</button>
+    <a class="view" href="index.html" target="_blank">Ver catálogo ↗</a>
+  </div>
+
+  <div class="statusbar" id="statusbar">
+    <span class="dot"></span>
+    <span>Tienes cambios sin publicar guardados en este navegador.</span>
+    <button class="abtn dark" id="btn-export-2" style="padding:5px 12px">Exportar products.json</button>
+    <button class="abtn ghost" id="btn-discard" style="padding:5px 12px; border-color:#ccc; color:#777">Descartar cambios</button>
+  </div>
+
+  <div class="admin-layout">
+    <aside class="admin-list">
+      <div class="list-tools">
+        <input type="text" id="search" placeholder="Buscar producto...">
+        <select id="filter-cat"><option value="__all__">Todas las categorías</option></select>
+        <div style="font-family:var(--font-mono); font-size:11px; color:var(--muted)" id="list-count"></div>
+      </div>
+      <div class="list-scroll" id="list"></div>
+    </aside>
+    <main id="pane">
+      <div class="placeholder-pane">Selecciona un producto de la izquierda<br>o crea uno nuevo.</div>
+    </main>
+  </div>
+</div>
+
+<script>
+  // === Acceso (gate cliente). Cambia la contraseña aquí: ===
+  window.PANEL_PASSWORD = "caballer2026";
+</script>
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>

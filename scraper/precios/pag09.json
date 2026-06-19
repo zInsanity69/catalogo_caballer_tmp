@@ -1,0 +1,11 @@
+{
+  "Hypercolor 5u.": {"precio":3.50,"edad":"+12","desc":"Produce una llama del mismo color que el de la bengala.","oferta":"2x5,50€"},
+  "Bengalas Pastel 12u.": {"precio":6.95,"edad":"+12","desc":"Efecto de chorro de estrellas blanco en aproximadamente un metro."},
+  "Chispitas 16cm. 10u.": {"precio":1.00,"edad":"+12","desc":"Produce estrellas de color blanco.","oferta":"2x5,50€"},
+  "Chispitas 50cm. 10u.": {"precio":3.50,"edad":"+12","desc":"Produce estrellas de color blanco."},
+  "Bengala Pastel 12cm 2u": {"precio":1.50,"edad":"+12","desc":"Realiza una llama blanca con chispas con una duración de 45''.","badge":"NUEVO"},
+  "Chispitas 30cm. 10u.": {"precio":2.00,"edad":"+12","desc":"Produce estrellas de color blanco."},
+  "Bengala Pastel 12cm 12u": {"precio":8.95,"edad":"+12","desc":"Realiza una llama blanca con chispas con una duración de 45''.","badge":"NUEVO"},
+  "Bengala Pastel 18cm 3u": {"precio":2.95,"edad":"+12","desc":"Realiza una llama blanca con chispas con una duración de 45''."},
+  "Bengala Pastel 18cm 12u": {"precio":11.95,"edad":"+12","desc":"Realiza una llama blanca con chispas con una duración de 45''.","badge":"NUEVO"}
+}

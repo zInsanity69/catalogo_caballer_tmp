@@ -1,0 +1,12 @@
+# Archivos pesados / de trabajo (no van al repo)
+images_full/
+nuevas_originales/
+pagina a copiar/
+pdf_pages/
+catalogo-petarderia.pdf
+catalogo-caballer.pdf
+data/pdf_texto.txt
+data/products.scraped.json
+.claude/
+node_modules/
+*.log

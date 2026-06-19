@@ -1,0 +1,6 @@
+{
+  "Río de Janeiro": {"precio":349.00,"edad":"+18","desc":"Conjunto pirotécnico compuesto por tres baterías con un total de 204 disparos y una duración aproximada de 90 segundos. Disponible solo por encargo."},
+  "Beijing": {"precio":397.00,"edad":"+18","desc":"Conjunto pirotécnico compuesto por tres baterías con un total de 384 disparos y una duración aproximada de 226 segundos. Disponible solo por encargo."},
+  "New York": {"precio":256.00,"edad":"+18","desc":"Conjunto pirotécnico compuesto por dos baterías con un total de 242 disparos y una duración aproximada de 90 segundos. Disponible solo por encargo."},
+  "Abu Dhabi": {"precio":598.00,"edad":"+18","desc":"Conjunto pirotécnico compuesto por cuatro baterías con un total de 340 disparos y una duración aproximada de 250 segundos. Disponible solo por encargo."}
+}

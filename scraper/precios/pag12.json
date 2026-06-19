@@ -1,0 +1,16 @@
+{
+  "La Font del Pi 2u.": {"precio":5.50,"edad":"+16","desc":"Surtidor de estrellas de colores rojas y verdes."},
+  "La Murta 1u.": {"precio":6.00,"edad":"+16","desc":"Estrellas, crisantemo e intermitentes blancos y crackling.","oferta":"2x10€"},
+  "Fuente Strike 16u.": {"precio":9.95,"edad":"+16","desc":"Fuente multicolor con silbato.","badge":"NUEVO"},
+  "Acuarelas 4u.": {"precio":5.95,"edad":"+16","desc":"Surtido de cuatro fuentes de distintos efectos y colores.","badge":"NUEVO"},
+  "Fuente Cuckoo 1u.": {"precio":3.50,"edad":"+16","desc":"Estrellas multicolor, cracker y silbatos.","badge":"NUEVO"},
+  "Fuente Rap y Rock 1u.": {"precio":6.00,"edad":"+16","desc":"Fuente de colores variados."},
+  "F. Avispas Asesinas 1u.": {"precio":3.50,"edad":"+16","desc":"Estrellas multicolor, cracker y silbatos."},
+  "Fuente Grecia 1u.": {"precio":4.50,"edad":"+16","desc":"Combinación de luces y perlas de colores."},
+  "Noche de verano 1u.": {"precio":5.00,"edad":"+16","desc":"Combinación de luces y perlas de colores."},
+  "Furia 1u.": {"precio":5.95,"edad":"+16","desc":"Chorro de estrellas blancas a gran altura."},
+  "Embrujada 1u.": {"precio":6.50,"edad":"+16","desc":"Fuente que realiza efectos crisantemos de varios colores.","oferta":"2x10€"},
+  "La Torre Eiffel 1u.": {"precio":19.95,"edad":"+16","desc":"Espectacular combinación de efectos y colores."},
+  "Olímpica 1u.": {"precio":7.50,"edad":"+16","desc":"Fuente de varios efectos y colores.","oferta":"2x10€"},
+  "Bespin Flash 2u.": {"precio":3.50,"edad":"+16","desc":"Combinación de estrellas multicolores, cracker y silbatos plateados.","incierto":true}
+}

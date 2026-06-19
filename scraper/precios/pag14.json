@@ -1,0 +1,16 @@
+{
+  "Moco de Dragón": {"precio":2.50,"edad":"+12","desc":"Produce una llama seguida de una expansión con forma de moco.","oferta":"3x5€"},
+  "Paracaídas multicolor": {"precio":6.95,"edad":"+18","desc":"Realiza una detonación de fuerte intensidad."},
+  "Fuchidors 10u.": {"precio":3.00,"edad":"+12","desc":"Se mueve por el suelo con un silbido y estela plateada.","oferta":"2x5€"},
+  "Destellos 12u.": {"precio":2.00,"edad":"+16","desc":"Destellos de flash de gran intensidad."},
+  "Botafuegos 1u.": {"precio":1.50,"edad":"+16","desc":"Produce una pequeña llama verde. Perfecto para iniciar otros artificios."},
+  "Farolets": {"precio":5.00,"edad":"+16","desc":"Farolillo volador."},
+  "Magic Box 1u.": {"precio":1.75,"edad":"+16","desc":"Fuente de colores y torbellinos de colores.","oferta":"4x6€"},
+  "Niagara": {"precio":4.00,"edad":"+16","desc":"Produce una llama roja con estrellas blancas."},
+  "Susto 1u.": {"precio":4.00,"edad":"+18","desc":"Fuente blanca y volcán de efecto cracker."},
+  "+ Susto": {"precio":5.50,"edad":"+18","desc":"Fuente blanca y volcán de efecto cracker."},
+  "Oferta Suso + Susto": {"precio":7.50,"edad":"+18","desc":"Susto + +Susto, los dos juntos.","badge":"OFERTA"},
+  "La Caja Loca": {"precio":19.00,"edad":"+18","desc":"Misiles silbadores de distinto tamaño y sonido.","oferta":"3x50€"},
+  "Batería 25 misiles 1u.": {"precio":4.50,"edad":"+18","desc":"Batería que dispara 25 misiles silbadores."},
+  "Batería 100 misiles": {"precio":10.50,"edad":"+18","desc":"Batería que dispara 100 misiles silbadores.","oferta":"3x30€"}
+}

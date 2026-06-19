@@ -1,0 +1,11 @@
+# Archivos pesados / de desarrollo que NO deben subirse al despliegue
+images_full/
+nuevas_originales/
+pagina a copiar/
+pdf_pages/
+scraper/
+catalogo-petarderia.pdf
+catalogo-caballer.pdf
+data/pdf_texto.txt
+data/products.scraped.json
+.claude/

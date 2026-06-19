@@ -1,0 +1,15 @@
+{
+  "Traca Valenciana 10m.": {"precio":10.00,"edad":"+18","desc":"Traca valenciana de 10 metros con trueno final."},
+  "Traca Valenciana 20m.": {"precio":20.00,"edad":"+18","desc":"Traca valenciana de 20 metros con trueno final."},
+  "Traca Valenciana 30m.": {"precio":30.00,"edad":"+18","desc":"Traca valenciana de 30 metros con trueno final."},
+  "Traca Valenciana 50m.": {"precio":45.00,"edad":"+18","desc":"Traca valenciana de 50 metros con trueno final."},
+  "Traca Valenciana 50m. reforzada": {"precio":50.00,"edad":"+18","desc":"Traca valenciana de 50 metros reforzada con detonaciones de fuerte intensidad cada 5 metros y trueno final."},
+  "Coletas 6u.": {"precio":3.00,"edad":"+16","desc":"Efecto crepitante de intensidad media.","oferta":"2x5,50€"},
+  "Canicas espaciales 6u.": {"precio":2.00,"edad":"+16","desc":"Estrellas crepitantes con sonido de mediana intensidad."},
+  "Cracker Bomba 12u.": {"precio":2.00,"edad":"+16","desc":"Estrellas crepitantes con sonido de mediana intensidad."},
+  "Kriptonita 4u.": {"precio":4.50,"edad":"+16","desc":"Estrellas crepitantes con sonido de mediana intensidad."},
+  "Nuclear Bomb": {"precio":4.98,"edad":"+16","desc":"Produce una explosión de estrellas crepitantes."},
+  "Bengala Plumero 6u.": {"precio":2.50,"edad":"+12","desc":"Produce una llama con tres cambios de color: rojo, verde y amarillo."},
+  "Crackeritos 50u.": {"precio":4.00,"edad":"+16","desc":"Realiza un efecto cracker.","badge":"NUEVO"},
+  "La Tardor 5u.": {"precio":3.50,"edad":"+12","desc":"Produce una llama con tres cambios de color: rojo, verde y amarillo.","oferta":"2x5,50€"}
+}

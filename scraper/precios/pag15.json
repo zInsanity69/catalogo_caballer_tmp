@@ -1,0 +1,10 @@
+{
+  "Bolas de Humo 6u.": {"precio":2.00,"edad":"+18","desc":"Realiza un intenso humo de colores.","oferta":"2x5€"},
+  "Baby Shower 2u.": {"precio":15.00,"edad":"+18","desc":"Produce humo intenso del color de la etiqueta seleccionada."},
+  "Antorcha de Humo 2u.": {"precio":15.00,"edad":"+18","desc":"Produce la salida de humo intenso del color indicado en la etiqueta."},
+  "Humo a Dos Bandas": {"precio":8.95,"edad":"+18","desc":"Produce humo por ambos lados del artificio."},
+  "Humo Afición": {"precio":8.95,"edad":"+18","desc":"Produce un intenso humo con cambio de color.","oferta":"2x5€"},
+  "Humarillas 4u.": {"precio":10.00,"edad":"+18","desc":"Salida de humo de gran intensidad en cuatro colores: rojo, blanco, azul y verde."},
+  "Mecha Algodón 25cm.": {"precio":0.25,"edad":null,"desc":"El método más seguro para prender todo tipo de artificio pirotécnico. 5 mechas por 1€."},
+  "Caja Madera + Stickers": {"precio":9.95,"edad":null,"desc":"Caja de madera para guardar pirotecnia. Decórala con nuestros stickers."}
+}

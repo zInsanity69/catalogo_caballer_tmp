@@ -1,0 +1,15 @@
+{
+  "Bombeta Japonesa 50u.": {"precio":1.00,"edad":"+12","desc":"Artificio que al lanzarlo al suelo produce un pequeño estallido."},
+  "Bombetas Grandes 50u.": {"precio":2.00,"edad":"+12","desc":"Realiza un pequeño estallido.","oferta":"2x3,50€"},
+  "Bombetas Grandes 50+10u.": {"precio":3.00,"edad":"+12","desc":"Realiza un pequeño estallido."},
+  "Mini Petardo 100u.": {"precio":1.50,"edad":"+16","desc":"Realiza un pequeño estallido."},
+  "Piratas 50u.": {"precio":1.00,"edad":"+16","desc":"Realiza un pequeño estallido."},
+  "Bucaneros 50u.": {"precio":1.50,"edad":"+16","desc":"Realiza un pequeño estallido."},
+  "Corsarios 50u.": {"precio":2.50,"edad":"+16","desc":"Realiza un pequeño estallido."},
+  "Granada Trueno 4u.": {"precio":5.50,"edad":"+16","desc":"Produce un pequeño estallido."},
+  "100 Petardos 100u.": {"precio":1.50,"edad":"+16","desc":"Realiza un estallido.","oferta":"3x3,50€"},
+  "Cobras 50u.": {"precio":2.50,"edad":"+16","desc":"Estallido de mediana intensidad."},
+  "Supermasclet 25u.": {"precio":2.98,"edad":"+16","desc":"Estallido de mediana intensidad."},
+  "Mega Masclet 20u.": {"precio":5.00,"edad":"+16","desc":"Produce un estallido de mediana intensidad."},
+  "Kit Ninja": {"precio":4.50,"edad":"+16","desc":"Lote compuesto por petardos y tracas de mediana intensidad.","badge":"NUEVO"}
+}

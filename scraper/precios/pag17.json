@@ -1,0 +1,11 @@
+{
+  "Supercandela 5b.": {"precio":2.50,"edad":"+16","desc":"Lanza 5 bolas de color con efecto cracker.","oferta":"4x7€"},
+  "Supercandela 30b. Verde a Rojo": {"precio":4.50,"edad":"+16","desc":"Lanza 30 bolas de color rojo con cambio a verde."},
+  "Supercandela 15b.": {"precio":3.50,"edad":"+16","desc":"Lanza 15 bolas de color con efecto cracker.","oferta":"4x10€"},
+  "California 10d": {"precio":3.00,"edad":"+16","desc":"Lanza consecutivamente 10 bolas multicolor."},
+  "Supercandela 30b.": {"precio":4.50,"edad":"+16","desc":"Lanza consecutivamente 30 bolas con efecto crackling.","oferta":"4x10€"},
+  "California 20d": {"precio":3.50,"edad":"+16","desc":"Lanza consecutivamente 20 bolas multicolor."},
+  "Pyropops": {"precio":10.00,"edad":"+16","desc":"Batería numérica con efectos de color surtido.","oferta":"3x20€"},
+  "MaxyPops": {"precio":12.00,"edad":"+16","desc":"Bolas de varios colores con una descarga de cracker final.","oferta":"3x24€"},
+  "Bat. Efectos 25d. 20mm premium": {"precio":24.95,"edad":"+18","desc":"Batería de 25 disparos con una descarga de cracker final con efectos premium."}
+}

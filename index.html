@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caballer · Todo el Arsenal · Catálogo 2026</title>
+<link rel="icon" href="assets/icono.jpeg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Barra de anuncios -->
+<div class="announce">
+  <div class="announce-track">
+    <span><span class="dot">●</span> CATÁLOGO 2026 — TODO EL ARSENAL</span>
+    <span><span class="dot">●</span> RECOGIDA EN TIENDA CON DNI</span>
+    <span><span class="dot">●</span> PIROTECNIA HOMOLOGADA CE</span>
+    <span><span class="dot">●</span> CATÁLOGO 2026 — TODO EL ARSENAL</span>
+    <span><span class="dot">●</span> RECOGIDA EN TIENDA CON DNI</span>
+    <span><span class="dot">●</span> PIROTECNIA HOMOLOGADA CE</span>
+  </div>
+</div>
+
+<!-- Navegación -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="logo" href="index.html">
+      <img src="assets/logo-blanco.svg" alt="Caballer" class="logo-svg" onerror="this.src='assets/logo-blanco.png'">
+    </a>
+    <div class="nav-right">
+      <span class="ink-chip" style="background:var(--yellow);color:var(--ink)">Catálogo 2026</span>
+    </div>
+  </div>
+</nav>
+
+<!-- Catálogo -->
+<section class="section">
+  <div class="breadcrumb">Catálogo 2026</div>
+  <div class="section-head">
+    <div>
+      <p class="section-kicker" id="kicker">Catálogo 2026</p>
+      <h2 class="section-title" style="font-family:'Bowlby One'"><span id="t1">Todo el</span> <span class="accent" id="t2">arsenal</span></h2>
+    </div>
+    <div class="head-tools">
+      <div class="search-inline">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="search" placeholder="Buscar...">
+      </div>
+      <a class="btn-pdf" href="catalogo-caballer-tmp.pdf" download>
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+        Descargar catálogo PDF
+      </a>
+    </div>
+  </div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="count-line" id="count-line"></div>
+  <div class="products-grid" id="grid"></div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="foot-inner">
+    <h2 class="foot-cta"><span class="yel">TODO</span> EL <span class="pk">ARSENAL</span> <span class="or">2026</span></h2>
+    <div class="foot-grid">
+      <div class="foot-col">
+        <img src="assets/logo-blanco.svg" alt="Caballer" style="height:48px;margin-bottom:14px" onerror="this.src='assets/logo-blanco.png'">
+        <p>Pirotecnia homologada CE. Recogida obligatoria en tienda con DNI. No se envía a domicilio.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Tiendas</h5>
+        <ul id="foot-tiendas"></ul>
+      </div>
+      <div class="foot-col">
+        <h5>Catálogo</h5>
+        <ul id="foot-cats"></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Caballer · Catálogo</span>
+      <span>Pirotecnia · Valencia · Alicante · Cartagena</span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

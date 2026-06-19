@@ -1,0 +1,15 @@
+{
+  "Volador Trueno 12u.": {"precio":2.00,"edad":"+16","desc":"Salida voladora con efecto trueno final."},
+  "Volador Surtido": {"precio":14.95,"edad":"+16","desc":"Salida voladora con color variado."},
+  "Volador Risotada 12u.": {"precio":2.00,"edad":"+16","desc":"Sube con efecto triple silbato.","oferta":"3x5€"},
+  "Volador Desperado 6u.": {"precio":24.95,"edad":"+16","desc":"Salida voladora con efecto color variado."},
+  "V. Silbato Cracker 12u.": {"precio":2.00,"edad":"+16","desc":"Salida voladora con efecto silbato y final cracker.","oferta":"3x5€"},
+  "Volador Galaxy 6u.": {"precio":34.95,"edad":"+16","desc":"Salida voladora con efecto color variado."},
+  "Volador Screaming 12u.": {"precio":9.95,"edad":"+16","desc":"Subida silbadora con efecto final."},
+  "Volador Roncador 12u.": {"precio":9.95,"edad":"+16","desc":"Subida con efecto roncador."},
+  "Volador Hyper Space 6u.": {"precio":52.50,"edad":"+16","desc":"Salida voladora con efecto color variado."},
+  "Cohete Trueno Alborany Nº17 5u.": {"precio":19.99,"edad":"+18","desc":"Cohete nacional con potente trueno final."},
+  "Cohete Multicolor Alborán Nº17 5u.": {"precio":19.99,"edad":"+18","desc":"Cohete nacional con efecto multicolor."},
+  "Cohete Trueno Alborán Nº19 5u.": {"precio":22.50,"edad":"+18","desc":"Cohete nacional con potente trueno final."},
+  "Cohete Arcoiris Alborán Nº19 5u.": {"precio":22.50,"edad":"+18","desc":"Cohete nacional con efecto arcoíris."}
+}

@@ -1,0 +1,11 @@
+{
+  "Gran Carnaval 1u.": {"precio":2.50,"edad":"+16","desc":"Intenso surtidor de crisantemos blancos."},
+  "Naranja&Limón 1u.": {"precio":5.00,"edad":"+16","desc":"Combinación de colores y crisantemos.","oferta":"2x9€"},
+  "Fuente K.O. 1u.": {"precio":9.95,"edad":"+16","desc":"Fuente que realiza efectos de color y crackling.","badge":"NUEVO"},
+  "Fuente Ikaris 1u.": {"precio":11.95,"edad":"+16","desc":"Realiza efectos de color variados y crackling.","badge":"NUEVO"},
+  "G. Triangular 1u.": {"precio":12.95,"edad":"+16","desc":"Crisantemos, estrellas y cracker."},
+  "Chicago 1u.": {"precio":24.95,"precio_antes":34.95,"edad":"+16","desc":"Combinación de fuentes de gran tamaño.","badge":"OFERTA"},
+  "La Mona 1u.": {"precio":14.95,"edad":"+18","desc":"Chorro a gran altura, unos 5 metros, con final de cracker."},
+  "Gran King 1u.": {"precio":29.95,"edad":"+18","desc":"Chorro a gran altura, unos 4-5 metros, con final de cracker."},
+  "Oferta La Mona + Gran King": {"precio":39.95,"edad":"+18","desc":"La Mona + Gran King juntas.","badge":"OFERTA"}
+}
